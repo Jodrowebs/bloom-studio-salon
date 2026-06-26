@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bloom Studio | Tu salón de belleza</title>
+  <meta name="description" content="Bloom Studio — salón de belleza moderno y acogedor. Cortes, color y cuidado capilar en Madrid. ¡Reserva online!" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-wrap">
+      <a href="#" class="logo">
+        <svg class="logo-flower" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="10" r="4" fill="#e8a598"/>
+          <circle cx="22" cy="16" r="4" fill="#d4b5c0"/>
+          <circle cx="16" cy="22" r="4" fill="#b5ccc0"/>
+          <circle cx="10" cy="16" r="4" fill="#e8c5a0"/>
+          <circle cx="16" cy="16" r="5" fill="#fff"/>
+        </svg>
+        <span>bloom<strong>studio</strong></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#nosotras">Nosotras</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#galeria">Galería</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#reserva" class="btn-bloom">Reservar ✿</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-left">
+      <div class="hero-tag fade-in">✿ Madrid · Salón de Belleza</div>
+      <h1 class="fade-in">
+        Tu mejor<br />versión<br /><em>te espera</em>
+      </h1>
+      <p class="fade-in">Un espacio lleno de luz, cariño y talento donde cada visita se convierte en un momento tuyo.</p>
+      <div class="hero-btns fade-in">
+        <a href="#reserva" class="btn-primary">Reservar cita</a>
+        <a href="#servicios" class="btn-secondary">Ver servicios</a>
+      </div>
+      <div class="hero-badges fade-in">
+        <div class="badge">
+          <span class="badge-n">500+</span>
+          <span>reseñas 5★</span>
+        </div>
+        <div class="badge-divider"></div>
+        <div class="badge">
+          <span class="badge-n">10</span>
+          <span>años de amor</span>
+        </div>
+        <div class="badge-divider"></div>
+        <div class="badge">
+          <span class="badge-n">12</span>
+          <span>estilistas</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right fade-in">
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&auto=format&fit=crop&q=85" alt="Bloom Studio" class="hero-img" />
+        <div class="hero-pill hero-pill-1">
+          <span>🌿</span>
+          <div>
+            <strong>Productos naturales</strong>
+            <small>100% eco-friendly</small>
+          </div>
+        </div>
+        <div class="hero-pill hero-pill-2">
+          <span>⭐</span>
+          <div>
+            <strong>4.9 / 5.0</strong>
+            <small>Google Reviews</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTRAS -->
+  <section class="about" id="nosotras">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-col fade-in">
+          <div class="about-img-stack">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&auto=format&fit=crop&q=80" alt="Interior Bloom" class="about-main" />
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=400&auto=format&fit=crop&q=80" alt="Detalle" class="about-mini" />
+          </div>
+        </div>
+        <div class="about-text fade-in">
+          <span class="tag-label">Nuestra historia ✿</span>
+          <h2>Un espacio donde<br /><em>florecen</em> las ideas</h2>
+          <p>Bloom Studio nació en 2014 con una misión clara: crear un salón donde cada cliente se sienta como en casa. Sin prisas, sin estrés, solo tú y tu estilista de confianza creando magia juntas.</p>
+          <p>Creemos en la belleza sostenible. Por eso todos nuestros productos son libres de sulfatos, cruelty-free y empacados de forma eco-responsable. Cuidamos tu cabello y el planeta.</p>
+          <div class="about-values">
+            <div class="av-item">
+              <div class="av-icon">🌱</div>
+              <h4>Natural</h4>
+              <p>Productos 100% sostenibles</p>
+            </div>
+            <div class="av-item">
+              <div class="av-icon">💛</div>
+              <h4>Cercana</h4>
+              <p>Trato personalizado y cálido</p>
+            </div>
+            <div class="av-item">
+              <div class="av-icon">✨</div>
+              <h4>Creativa</h4>
+              <p>Tendencias con tu toque único</p>
+            </div>
+          </div>
+          <a href="#reserva" class="btn-primary">Conocernos →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="sec-header fade-in">
+        <span class="tag-label">Lo que hacemos ✿</span>
+        <h2>Nuestros <em>servicios</em></h2>
+        <p>Cada servicio está pensado para que salgas sintiéndote increíble.</p>
+      </div>
+      <div class="services-tabs">
+        <div class="tabs-nav fade-in" id="tabsNav">
+          <button class="tab-btn active" data-cat="todos">Todos</button>
+          <button class="tab-btn" data-cat="corte">Cortes</button>
+          <button class="tab-btn" data-cat="color">Color</button>
+          <button class="tab-btn" data-cat="trat">Tratamientos</button>
+          <button class="tab-btn" data-cat="pein">Peinados</button>
+        </div>
+        <div class="services-grid" id="servicesGrid">
+
+          <div class="svc-card fade-in" data-cat="corte">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=500&auto=format&fit=crop&q=80" alt="Corte mujer" />
+              <div class="svc-badge">Más popular</div>
+            </div>
+            <div class="svc-body">
+              <div class="svc-icon">✂️</div>
+              <h3>Corte de mujer</h3>
+              <p>Lavado, corte personalizado y secado con productos seleccionados para ti.</p>
+              <div class="svc-bottom">
+                <span class="svc-price">desde 32€</span>
+                <a href="#reserva" class="svc-btn">Reservar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="svc-card fade-in" data-cat="corte">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=500&auto=format&fit=crop&q=80" alt="Corte hombre" />
+            </div>
+            <div class="svc-body">
+              <div class="svc-icon">💈</div>
+              <h3>Corte de hombre</h3>
+              <p>Corte de precisión masculino con acabado impecable y detalle en barba.</p>
+              <div class="svc-bottom">
+                <span class="svc-price">desde 20€</span>
+                <a href="#reserva" class="svc-btn">Reservar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="svc-card fade-in" data-cat="color">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500&auto=format&fit=crop&q=80" alt="Coloración" />
+            </div>
+            <div class="svc-body">
+              <div class="svc-icon">🎨</div>
+              <h3>Coloración</h3>
+              <p>Color de baño, permanente o vegetal. Tonos naturales o atrevidos, tú decides.</p>
+              <div class="svc-bottom">
+                <span class="svc-price">desde 48€</span>
+                <a href="#reserva" class="svc-btn">Reservar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="svc-card fade-in" data-cat="color">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1522337094846-8a818192de1f?w=500&auto=format&fit=crop&q=80" alt="Mechas" />
+              <div class="svc-badge">Tendencia</div>
+            </div>
+            <div class="svc-body">
+              <div class="svc-icon">🌟</div>
+              <h3>Mechas & Balayage</h3>
+              <p>Iluminación natural o dramática. Técnicas babylights, highlights y balayage.</p>
+              <div class="svc-bottom">
+                <span class="svc-price">desde 65€</span>
+                <a href="#reserva" class="svc-btn">Reservar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="svc-card fade-in" data-cat="trat">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=500&auto=format&fit=crop&q=80" alt="Tratamiento" />
+            </div>
+            <div class="svc-body">
+              <div class="svc-icon">💆</div>
+              <h3>Tratamiento capilar</h3>
+              <p>Hidratación, queratina, Olaplex y mascarillas reparadoras. ¡Cabello como seda!</p>
+              <div class="svc-bottom">
+                <span class="svc-price">desde 38€</span>
+                <a href="#reserva" class="svc-btn">Reservar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="svc-card fade-in" data-cat="pein">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=500&auto=format&fit=crop&q=80" alt="Peinados" />
+            </div>
+            <div class="svc-body">
+              <div class="svc-icon">👑</div>
+              <h3>Peinados especiales</h3>
+              <p>Recogidos y peinados para bodas, comuniones, graduaciones y eventos.</p>
+              <div class="svc-bottom">
+                <span class="svc-price">desde 42€</span>
+                <a href="#reserva" class="svc-btn">Reservar</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPO -->
+  <section class="team" id="equipo">
+    <div class="team-bg-shape"></div>
+    <div class="container">
+      <div class="sec-header fade-in">
+        <span class="tag-label">Conoce a nuestras chicas ✿</span>
+        <h2>El equipo <em>Bloom</em></h2>
+        <p>Un equipo apasionado, formado y con ganas de hacer magia con tu pelo.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card fade-in">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&auto=format&fit=crop&q=80" alt="Lucía" />
+            <div class="team-tag">Fundadora</div>
+          </div>
+          <div class="team-info">
+            <h3>Lucía Romero</h3>
+            <span>Directora & Colorista</span>
+            <div class="team-stars">★★★★★</div>
+            <p>10 años transformando cabelleras. Especialista en coloración vegetal y técnicas naturales.</p>
+          </div>
+        </div>
+        <div class="team-card fade-in">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=500&auto=format&fit=crop&q=80" alt="Andrea" />
+          </div>
+          <div class="team-info">
+            <h3>Andrea Vidal</h3>
+            <span>Estilista Senior</span>
+            <div class="team-stars">★★★★★</div>
+            <p>Experta en cortes de tendencia y peinados de novia. 8 años de experiencia en el sector.</p>
+          </div>
+        </div>
+        <div class="team-card fade-in">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=500&auto=format&fit=crop&q=80" alt="Martín" />
+          </div>
+          <div class="team-info">
+            <h3>Martín Suárez</h3>
+            <span>Barbero & Estilista</span>
+            <div class="team-stars">★★★★★</div>
+            <p>El favorito de los chicos. Cortes masculinos de precisión con un toque moderno y urbano.</p>
+          </div>
+        </div>
+        <div class="team-card fade-in">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=500&auto=format&fit=crop&q=80" alt="Paula" />
+          </div>
+          <div class="team-info">
+            <h3>Paula Moreno</h3>
+            <span>Especialista en Tratamientos</span>
+            <div class="team-stars">★★★★★</div>
+            <p>La reina de Olaplex y los tratamientos reparadores. Devuelve la vida a cualquier cabello.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <div class="sec-header fade-in">
+        <span class="tag-label">Nuestro trabajo ✿</span>
+        <h2>La galería <em>Bloom</em></h2>
+        <p>Una pequeña muestra de las transformaciones que hacemos cada día.</p>
+      </div>
+      <div class="gallery-filter fade-in" id="galleryFilter">
+        <button class="gf-btn active" data-g="todos">Todos</button>
+        <button class="gf-btn" data-g="color">Color</button>
+        <button class="gf-btn" data-g="corte">Cortes</button>
+        <button class="gf-btn" data-g="pein">Peinados</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gal-item fade-in" data-g="color"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&auto=format&fit=crop&q=80" alt="Color 1" /><div class="gal-overlay"><span>Balayage dorado</span></div></div>
+        <div class="gal-item fade-in large" data-g="corte"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=800&auto=format&fit=crop&q=80" alt="Corte 1" /><div class="gal-overlay"><span>Bob texturizado</span></div></div>
+        <div class="gal-item fade-in" data-g="pein"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&auto=format&fit=crop&q=80" alt="Peinado 1" /><div class="gal-overlay"><span>Ondas románticas</span></div></div>
+        <div class="gal-item fade-in tall" data-g="color"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&auto=format&fit=crop&q=80" alt="Color 2" /><div class="gal-overlay"><span>Coloración natural</span></div></div>
+        <div class="gal-item fade-in" data-g="corte"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&auto=format&fit=crop&q=80" alt="Corte 2" /><div class="gal-overlay"><span>Fade moderno</span></div></div>
+        <div class="gal-item fade-in" data-g="pein"><img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=600&auto=format&fit=crop&q=80" alt="Peinado 2" /><div class="gal-overlay"><span>Tratamiento brillante</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIONES -->
+  <section class="reviews" id="opiniones">
+    <div class="container">
+      <div class="sec-header fade-in">
+        <span class="tag-label">Nos lo dicen ellas ✿</span>
+        <h2>Opiniones <em>reales</em></h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card fade-in">
+          <div class="rc-stars">★★★★★</div>
+          <p>"Llevo 4 años yendo a Bloom y no cambiaría nada. Lucía entiende exactamente lo que quiero sin que tenga que explicarlo mucho. ¡El mejor salón de Madrid!"</p>
+          <div class="rc-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&auto=format&fit=crop&q=80" alt="Marta G." />
+            <div><strong>Marta G.</strong><small>Clienta desde 2020</small></div>
+          </div>
+          <div class="rc-platform">Google ★ 5.0</div>
+        </div>
+        <div class="review-card highlight fade-in">
+          <div class="rc-stars">★★★★★</div>
+          <p>"Vine para mi boda y Andrea hizo un recogido ESPECTACULAR. Todas mis invitadas me preguntaron dónde me había peinado. Profesionales increíbles y ambiente muy acogedor."</p>
+          <div class="rc-author">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&auto=format&fit=crop&q=80" alt="Carmen L." />
+            <div><strong>Carmen L.</strong><small>Clienta de boda</small></div>
+          </div>
+          <div class="rc-platform">Google ★ 5.0</div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="rc-stars">★★★★★</div>
+          <p>"Martín es un crack. Llevo 2 años yendo solo con él. El ambiente del salón es súper agradable y el precio está muy bien para la calidad que ofrecen."</p>
+          <div class="rc-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&auto=format&fit=crop&q=80" alt="Roberto P." />
+            <div><strong>Roberto P.</strong><small>Cliente desde 2022</small></div>
+          </div>
+          <div class="rc-platform">Google ★ 5.0</div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="rc-stars">★★★★★</div>
+          <p>"El tratamiento de queratina que me hizo Paula fue un antes y un después. Mi pelo está brillante, suave y manejable por primera vez en años. 100% recomendable."</p>
+          <div class="rc-author">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=80&auto=format&fit=crop&q=80" alt="Nuria F." />
+            <div><strong>Nuria F.</strong><small>Clienta desde 2021</small></div>
+          </div>
+          <div class="rc-platform">Google ★ 5.0</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVA -->
+  <section class="booking" id="reserva">
+    <div class="container">
+      <div class="booking-wrap">
+        <div class="booking-left fade-in">
+          <span class="tag-label">¡Te esperamos! ✿</span>
+          <h2>Reserva tu<br /><em>cita online</em></h2>
+          <p>Elige tu servicio favorito y te confirmamos la cita en menos de 2 horas. ¡Así de fácil!</p>
+          <ul class="booking-list">
+            <li><span>✿</span> Consulta gratuita incluida</li>
+            <li><span>✿</span> Cancelación sin coste hasta 24h antes</li>
+            <li><span>✿</span> Confirmación por WhatsApp</li>
+            <li><span>✿</span> Parking gratuito para clientas</li>
+          </ul>
+          <div class="booking-phone">
+            <a href="tel:+34913456789">
+              <span class="ph-icon">📞</span>
+              <div>
+                <small>¿Prefieres llamar?</small>
+                <strong>+34 913 456 789</strong>
+              </div>
+            </a>
+          </div>
+          <div class="booking-img-wrap">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=600&auto=format&fit=crop&q=80" alt="Bloom equipo" />
+          </div>
+        </div>
+        <div class="booking-right fade-in">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="bf-row">
+              <div class="bf-group">
+                <label>Tu nombre ✿</label>
+                <input type="text" placeholder="Ana García" required />
+              </div>
+              <div class="bf-group">
+                <label>Teléfono</label>
+                <input type="tel" placeholder="+34 6XX XXX XXX" required />
+              </div>
+            </div>
+            <div class="bf-group">
+              <label>Email</label>
+              <input type="email" placeholder="tu@email.com" />
+            </div>
+            <div class="bf-group">
+              <label>¿Qué te apetece? ✿</label>
+              <select required>
+                <option value="">Elige un servicio</option>
+                <option>Corte de mujer — desde 32€</option>
+                <option>Corte de hombre — desde 20€</option>
+                <option>Coloración — desde 48€</option>
+                <option>Mechas & Balayage — desde 65€</option>
+                <option>Tratamiento capilar — desde 38€</option>
+                <option>Peinado especial — desde 42€</option>
+              </select>
+            </div>
+            <div class="bf-group">
+              <label>¿Con quién te gustaría venir?</label>
+              <select>
+                <option value="">Sin preferencia</option>
+                <option>Lucía Romero</option>
+                <option>Andrea Vidal</option>
+                <option>Martín Suárez</option>
+                <option>Paula Moreno</option>
+              </select>
+            </div>
+            <div class="bf-row">
+              <div class="bf-group">
+                <label>Fecha</label>
+                <input type="date" id="dateInput" required />
+              </div>
+              <div class="bf-group">
+                <label>Hora</label>
+                <select required>
+                  <option value="">Elige hora</option>
+                  <option>09:00</option><option>09:30</option>
+                  <option>10:00</option><option>10:30</option>
+                  <option>11:00</option><option>11:30</option>
+                  <option>12:00</option><option>16:00</option>
+                  <option>16:30</option><option>17:00</option>
+                  <option>17:30</option><option>18:00</option>
+                  <option>18:30</option><option>19:00</option>
+                </select>
+              </div>
+            </div>
+            <div class="bf-group">
+              <label>Cuéntanos algo más (opcional)</label>
+              <textarea rows="3" placeholder="Por ejemplo: llevo el pelo muy dañado, me gustaría un look más natural..."></textarea>
+            </div>
+            <button type="submit" class="btn-bloom-full">
+              ✿ Confirmar cita
+            </button>
+            <p class="bf-legal">Al enviar aceptas nuestra <a href="#">política de privacidad</a>.</p>
+          </form>
+          <div class="booking-success" id="bookingSuccess" hidden>
+            <div class="bs-icon">🌸</div>
+            <h3>¡Cita solicitada!</h3>
+            <p>Te confirmamos la disponibilidad en menos de 2 horas por WhatsApp. ¡Nos vemos pronto!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN -->
+  <section class="location">
+    <div class="container">
+      <div class="location-grid">
+        <div class="location-info fade-in">
+          <span class="tag-label">Encuéntranos ✿</span>
+          <h2>Estamos en<br /><em>Madrid</em></h2>
+          <div class="loc-blocks">
+            <div class="loc-block">
+              <span class="loc-emoji">📍</span>
+              <div>
+                <h4>Dirección</h4>
+                <p>Calle Fuencarral 112, bajo<br />28010 Madrid</p>
+              </div>
+            </div>
+            <div class="loc-block">
+              <span class="loc-emoji">🕐</span>
+              <div>
+                <h4>Horario</h4>
+                <p>Lun–Vie: 9:30 – 20:00<br />Sábado: 9:30 – 18:00<br />Domingo: Cerrado</p>
+              </div>
+            </div>
+            <div class="loc-block">
+              <span class="loc-emoji">📞</span>
+              <div>
+                <h4>Contacto</h4>
+                <p><a href="tel:+34913456789">+34 913 456 789</a><br /><a href="mailto:hola@bloomstudio.es">hola@bloomstudio.es</a></p>
+              </div>
+            </div>
+            <div class="loc-block">
+              <span class="loc-emoji">🚇</span>
+              <div>
+                <h4>Metro</h4>
+                <p>Tribunal (L10) · Bilbao (L4)<br />Bus: 21, 40, 147</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="map-wrap fade-in">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3036.5!2d-3.7018!3d40.4305!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDI1JzQ5LjgiTiAzwrA0MicwNi41Ilc!5e0!3m2!1ses!2ses!4v1700000000001"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Ubicación Bloom Studio">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="logo footer-logo">
+              <svg class="logo-flower" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="10" r="4" fill="#e8a598"/>
+                <circle cx="22" cy="16" r="4" fill="#d4b5c0"/>
+                <circle cx="16" cy="22" r="4" fill="#b5ccc0"/>
+                <circle cx="10" cy="16" r="4" fill="#e8c5a0"/>
+                <circle cx="16" cy="16" r="5" fill="#fff9f5"/>
+              </svg>
+              <span>bloom<strong>studio</strong></span>
+            </a>
+            <p>Un salón donde la belleza florece cada día. Cuidamos tu cabello y tu bienestar.</p>
+            <div class="social-row">
+              <a href="#" aria-label="Instagram" class="social-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="#" aria-label="TikTok" class="social-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+              </a>
+              <a href="#" aria-label="Pinterest" class="social-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h5>Servicios</h5>
+            <ul>
+              <li><a href="#servicios">Corte de mujer</a></li>
+              <li><a href="#servicios">Corte de hombre</a></li>
+              <li><a href="#servicios">Coloración</a></li>
+              <li><a href="#servicios">Mechas & Balayage</a></li>
+              <li><a href="#servicios">Tratamientos</a></li>
+              <li><a href="#servicios">Peinados</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Salón</h5>
+            <ul>
+              <li><a href="#nosotras">Sobre nosotras</a></li>
+              <li><a href="#equipo">El equipo</a></li>
+              <li><a href="#galeria">Galería</a></li>
+              <li><a href="#opiniones">Opiniones</a></li>
+              <li><a href="#reserva">Reservar cita</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Contacto</h5>
+            <ul class="contact-list">
+              <li>📍 Fuencarral 112, Madrid</li>
+              <li>📞 <a href="tel:+34913456789">+34 913 456 789</a></li>
+              <li>✉ <a href="mailto:hola@bloomstudio.es">hola@bloomstudio.es</a></li>
+              <li>🕐 Lun–Vie 9:30–20:00</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Bloom Studio · Hecho con 🌸 en Madrid</p>
+        <div class="footer-legal">
+          <a href="#">Privacidad</a>
+          <a href="#">Aviso legal</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/34913456789?text=Hola%20Bloom%20Studio%20%F0%9F%8C%B8%20Me%20gustar%C3%ADa%20reservar%20una%20cita." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <button class="back-top" id="backTop" aria-label="Volver arriba">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
